@@ -41,6 +41,11 @@ The goal of the project was to apply web development, database design, authentic
 
 Academic project completed as a first functional version. Future improvements could include a more polished user interface, better error handling, stronger key management, and a more detailed audit/history system.
 
+This application was developed for educational purposes to explore digital signatures, document integrity, and cryptographic concepts.
+
+It has not undergone a comprehensive security audit and is not intended for production use or the management of sensitive documents.
+
+
 
 ## Getting started
 
