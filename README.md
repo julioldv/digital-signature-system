@@ -40,3 +40,70 @@ The goal of the project was to apply web development, database design, authentic
 ## Project status
 
 Academic project completed as a first functional version. Future improvements could include a more polished user interface, better error handling, stronger key management, and a more detailed audit/history system.
+
+
+## Getting started
+
+### Prerequisites
+
+- PHP 8.2 or a compatible newer version
+- Composer
+- Node.js and npm
+- MySQL
+- PHP OpenSSL and PDO MySQL extensions
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/julioldv/digital-signature-system.git
+cd digital-signature-system
+```
+
+Install dependencies:
+
+```bash
+composer install
+npm install
+```
+
+Create the environment configuration:
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+Create an empty MySQL database and configure the
+following variables in `.env`:
+
+```dotenv
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=digital_signature_system
+DB_USERNAME=your_username
+DB_PASSWORD=your_password
+```
+
+Run the database migrations:
+
+```bash
+php artisan migrate
+```
+
+Start the Laravel development server:
+
+```bash
+php artisan serve
+```
+
+In a separate terminal, start Vite:
+
+```bash
+npm run dev
+```
+
+Open http://localhost:8000 in your browser.
